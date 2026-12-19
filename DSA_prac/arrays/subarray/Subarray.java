@@ -1,5 +1,3 @@
-package java_lang;
-
 public class Subarray {
 
     public static void main(String[] args) {

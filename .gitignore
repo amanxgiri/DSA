@@ -1,1 +1,4 @@
-/java_lang/*.class
+*.class
+/out/
+__pycache__/
+*.pyc

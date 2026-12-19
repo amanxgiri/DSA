@@ -1,9 +1,8 @@
-// package DSA_prac.stacks;
 
 // import java.util.ArrayList;
 import java.util.*;
 
-public class basicsOfStacks {
+public class StackBasics {
 
     public static void main(String[] args) {
 

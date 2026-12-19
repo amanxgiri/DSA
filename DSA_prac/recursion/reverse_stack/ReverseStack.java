@@ -1,8 +1,7 @@
-// package DSA_prac.Recursion;
 
 import java.util.*;
 
-public class revStack {
+public class ReverseStack {
 
     public static void reverseStack(Deque<Integer> stack) {
 
@@ -13,7 +12,6 @@ public class revStack {
         int top = stack.pop();
         reverseStack(stack);
         // insertAtBottom with auxilliary space - O(N)
-
         Deque<Integer> temp = new ArrayDeque<>();
         while (!stack.isEmpty()) {
             temp.push(stack.pop());
